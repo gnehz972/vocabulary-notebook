@@ -1,3 +1,19 @@
+## heuristic
+
+*/hjʊˈrɪstɪk/*
+
+> A problem-solving approach or method that is practical and efficient, though not guaranteed to be optimal or perfect; a rule of thumb.
+
+**启发式；启发法**
+
+- The algorithm uses a heuristic to quickly narrow down the possible solutions.
+- 该算法使用启发式方法快速缩小可能的解决方案范围。
+
+*Commonly used in artificial intelligence, mathematics, and decision-making processes where an exact solution is too complex or time-consuming to find.*
+
+<!-- timestamp=2026-08-10T10:52:23.630+08:00 -->
+
+---
 ## triage
 
 */traɪɑːʒ/*
