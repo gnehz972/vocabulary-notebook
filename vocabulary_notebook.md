@@ -1,3 +1,19 @@
+## inconclusive
+
+*/ˌɪnkənˈkluːsɪv/*
+
+> Not leading to a clear decision or result; not ending doubt or a debate.
+
+**不确定的；无结果的**
+
+- The medical tests proved inconclusive, so further examinations are needed.
+- 医学检测结果并不确凿，因此需要进行进一步的检查。
+
+*Frequently used in legal, scientific, or investigative contexts to describe evidence or results that fail to prove something definitively.*
+
+<!-- timestamp=2026-11-23T15:00:27.895+08:00 -->
+
+---
 ## expedite
 
 */ˈekspədaɪt/*
