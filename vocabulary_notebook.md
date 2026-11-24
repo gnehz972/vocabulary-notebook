@@ -1,3 +1,19 @@
+## reimbursable
+
+*/ˌriːbɜːrsˈəbl/*
+
+> Able to be repaid or compensated for money that has been spent.
+
+**可报销的；可偿还的**
+
+- Business travel expenses are fully reimbursable by the company.
+- 商务差旅费用可由公司全额报销。
+
+*Frequently used in corporate finance, insurance, and travel contexts
+
+<!-- timestamp=2026-11-24T15:47:57.817+08:00 -->
+
+---
 ## inconclusive
 
 */ˌɪnkənˈkluːsɪv/*
