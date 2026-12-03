@@ -1,3 +1,19 @@
+## cadence
+
+*/ˈkeɪdns/*
+
+> A rhythmic flow of a sequence of sounds or words; the beat, rate, or measure of any rhythmic movement.
+
+**节奏；韵律；抑扬**
+
+- He spoke with a slow, measured cadence.
+- 他说话带有缓慢而有节制的韵律。
+
+*Often used in music, poetry, or to describe the natural rise and fall of a person's voice when speaking.*
+
+<!-- timestamp=2026-12-03T12:59:27.646+08:00 -->
+
+---
 ## monochrome
 
 */ˈmɒn.rə.kəʊm//*
@@ -888,22 +904,6 @@
 *Often used in statistics, machine learning, and decision-making under uncertainty.*
 
 <!-- timestamp=2026-05-11T12:25:36.748+08:00 -->
-
----
-## cadence
-
-*/ˈkædəns/*
-
-> The rhythm or pace of speech, movement, or music; a recurring pattern that gives flow and structure.
-
-**节奏；韵律**
-
-- The poem’s cadence was soothing and hypnotic.
-- 这首诗的节奏舒缓而具有催眠效果。
-
-*Often used to describe the natural rhythm in spoken language or poetic lines, especially in literary or musical contexts.*
-
-<!-- timestamp=2026-04-27T12:31:22.642+08:00 -->
 
 ---
 ## curly apostrophe
