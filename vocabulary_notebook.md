@@ -1,3 +1,19 @@
+## siloed
+
+*/ˈsaɪləʊd/*
+
+> Isolated from other departments or sectors within an organization, leading to a lack of communication and cooperation.
+
+**孤岛化的；信息隔离的**
+
+- The marketing and sales teams were too siloed to share crucial customer data.
+- 市场部和销售部之间各自为政，无法共享关键的客户数据。
+
+*Often used in a business or organizational context to describe a counterproductive lack of cross-departmental collaboration.*
+
+<!-- timestamp=2026-12-03T21:41:07.118+08:00 -->
+
+---
 ## cadence
 
 */ˈkeɪdns/*
