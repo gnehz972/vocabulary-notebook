@@ -1,3 +1,19 @@
+## monochrome
+
+*/ˈmɒn.rə.kəʊm//*
+
+> A photograph or picture developed or executed in black and white or in varying tones of only one color.
+
+**单色；黑白**
+
+- The artist created a striking monochrome portrait using only shades of blue.
+- 这位艺术家仅用不同深浅的蓝色创作了一幅醒目的单色肖像画。
+
+*Often used in photography, art, and technology (such as screens or printing) to describe a single-hue color scheme.*
+
+<!-- timestamp=2026-12-03T11:26:14.870+08:00 -->
+
+---
 ## reimbursable
 
 */ˌriːbɜːrsˈəbl/*
