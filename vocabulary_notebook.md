@@ -1,3 +1,19 @@
+## exposition
+
+*/ˌɛkspəˈzɪʃən/*
+
+> A comprehensive description and explanation of an idea or theory; a large public exhibition of art or trade goods.
+
+**博览会；阐述，讲解**
+
+- The museum is hosting a major exposition of contemporary art.
+- 这家博物馆正在举办一场大型当代艺术博览会。
+
+*In literature and drama, "exposition" also refers to the part of the story that introduces background information about events, settings, or characters.*
+
+<!-- timestamp=2026-12-07T10:42:42.463+08:00 -->
+
+---
 ## capitol
 
 */ˈkæpɪtəl/*
