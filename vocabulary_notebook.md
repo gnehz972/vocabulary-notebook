@@ -1,3 +1,19 @@
+## capitol
+
+*/ˈkæpɪtəl/*
+
+> The building in which a state legislature meets, or specifically the building in Washington, D.C., used by the United States Congress.
+
+**国会大厦；州议会大厦**
+
+- The protesters gathered outside the state capitol to voice their concerns.
+- 抗议者聚集在州议会大厦外表达他们的诉求。
+
+*Note: Do not confuse it with "capital" (with an 'a'), which refers to a city housing a government, wealth, or uppercase letters.*
+
+<!-- timestamp=2026-12-07T10:39:53.928+08:00 -->
+
+---
 ## siloed
 
 */ˈsaɪləʊd/*
