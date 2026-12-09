@@ -1,3 +1,19 @@
+## hydrogen
+
+*/ˈhaɪdrədʒən/*
+
+> A colorless, odorless, flammable gas that is the simplest and most abundant element in the universe.
+
+**氢；氢气**
+
+- Hydrogen is the lightest of all chemical elements.
+- 氢是所有化学元素中最轻的。
+
+*Often used in scientific contexts and discussions about clean energy (like hydrogen fuel cells).*
+
+<!-- timestamp=2026-12-09T10:06:24.519+08:00 -->
+
+---
 ## exposition
 
 */ˌɛkspəˈzɪʃən/*
