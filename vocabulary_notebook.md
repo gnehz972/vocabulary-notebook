@@ -1,3 +1,19 @@
+## argon
+
+*/ˈɑːrɡɒn/*
+
+> A chemical element that is a colorless, odorless noble gas, making up about 1% of the Earth's atmosphere.
+
+**氩**
+
+- Argon is commonly used in light bulbs to prevent the filament from burning out.
+- 氩气常用于灯泡中，以防止灯丝烧断。
+
+*It is chemically inert, meaning it does not easily react with other elements.*
+
+<!-- timestamp=2026-12-09T10:06:54.275+08:00 -->
+
+---
 ## hydrogen
 
 */ˈhaɪdrədʒən/*
