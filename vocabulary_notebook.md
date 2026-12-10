@@ -1,3 +1,19 @@
+## tenure
+
+*/ˈtɛnjər/*
+
+> The legal right, term, or conditions of holding property, an office, or a position (especially a permanent academic position).
+
+**任期；（土地等的）保有期；终身教职**
+
+- He was granted tenure after six years as an assistant professor.
+- 他担任助理教授六年之后获得了终身教职。
+
+*Often used in academic contexts to describe the status of a professor who cannot be easily fired, but also applies to the length of time someone holds an elected office or job.*
+
+<!-- timestamp=2026-12-10T16:10:44.710+08:00 -->
+
+---
 ## argon
 
 */ˈɑːrɡɒn/*
